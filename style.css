@@ -4,3 +4,5 @@
 
 /* Identidad institucional UAGro · CyTI */
 .site-logo{display:block;width:clamp(190px,29vw,340px);height:auto;object-fit:contain;flex-shrink:0}.brand{min-width:0;gap:20px}.brand>div{min-width:0}.brand small{line-height:1.5}header{flex-wrap:wrap}@media(max-width:720px){.brand{flex-direction:column;align-items:flex-start;gap:10px}.site-logo{width:min(300px,82vw)}.brand small{max-width:none}#identity{width:100%}}
+
+.recover-link{margin:16px 0;font-size:14px}.recover-link a{color:#24588b;font-weight:650;text-decoration:underline;text-underline-offset:3px}#recovery-status{font-weight:600;overflow-wrap:anywhere}#recovery-status.danger{color:#ad3434}#recovery-status.success{color:#14774e}
